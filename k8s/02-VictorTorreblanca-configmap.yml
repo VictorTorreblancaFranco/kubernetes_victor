@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: victortorreblanca-api-config
+  namespace: victortorreblanca-api-ns
+  labels:
+    app: victortorreblanca-api
+data:
+  APP_ENV: "produccion"
+  APP_PORT: "8085"
+  APP_VERSION: "1.0.0"

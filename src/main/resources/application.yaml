@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: victor-persona-rest
+
+r2dbc:
+
+    url: r2dbc:h2
